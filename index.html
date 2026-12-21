@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0c0b19"><title>Sway</title><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header><strong>Sway</strong><div id="connection">Connecting</div></header>
+<div class="stage" aria-hidden="true"><div class="sphere"><i></i><i></i></div></div>
+<div class="heading"><h1>Transfer through motion.</h1><p id="status" role="status">Connecting to Windows…</p></div>
+<section class="send-panel"><h2>Send to Windows</h2>
+<label class="picker"><input id="file" type="file"><span class="plus">+</span><span><strong id="chosen">Choose a file</strong><small id="size">Photo, video or document</small></span></label>
+<div class="actions"><button id="motion" disabled>Arm flick</button><button id="send" disabled>Send manually</button></div>
+<div class="meter" hidden><progress id="progress" value="0" max="1"></progress><button id="cancel" disabled>Cancel</button></div></section>
+<section class="inbox"><div class="row"><h2>From Windows</h2><button id="refresh">Refresh</button></div><ul id="files"></ul></section>
+<button id="forget" hidden>Forget this laptop</button>
+</main><script src="/sha.js"></script><script src="/motion.js"></script><script src="/phone.js"></script></body></html>
