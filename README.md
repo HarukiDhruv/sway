@@ -4,8 +4,6 @@
 
 Pick a photo on your iPhone. Flick your wrist. A soft blue orb wakes up in the corner of your Windows desktop, and the photo opens in your viewer. The file travels over your own Wi-Fi.
 
-<!-- DEMO_VIDEO: Replace this comment with [Watch the flick-to-desktop demo](YOUR_VIDEO_URL). -->
-
 ## What happens between the flick and the photo?
 
 1. **The phone catches the flick.** Tap **Arm flick** to listen for motion. The browser checks acceleration, rotation, and direction across several samples. One deliberate flick disarms the gesture and signals the paired laptop.
